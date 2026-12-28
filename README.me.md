@@ -41,4 +41,6 @@ Kako citirati: Popović, T. (2026). *Digitalna transformacija: Od ideje do trajn
 
 Pri pripremi knjige korišćeni su alati vještačke inteligencije za pisanje, provjeru izvora i crtanje slika; autor je pregledao sav sadržaj i odgovoran je za njega.
 
+**Napomena o odgovornosti.** Knjiga se daje takva kakva jeste (*as is*), za učenje. Nije pravni, finansijski ni drugi stručni savjet: propisi, datumi i brojevi se mijenjaju, pa prije odluke provjerite važeće izvore. Kao što piše u licenci (odjeljak 5), autor ne daje nikakve garancije i ne odgovara za upotrebu materijala.
+
 © 2026 Tomo Popović

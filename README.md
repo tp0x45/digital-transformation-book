@@ -41,4 +41,6 @@ How to cite: Popović, T. (2026). *Digital transformation: From idea to lasting 
 
 AI tools helped with drafting, checking sources and drawing figures; the author reviewed all of the content and is responsible for it.
 
+**Disclaimer.** The book is provided as is, for learning. It is not legal, financial or other professional advice: laws, dates and figures change, so check the current sources before you act on them. As the licence states (Section 5), the author gives no warranties and is not liable for any use of the material.
+
 © 2026 Tomo Popović
