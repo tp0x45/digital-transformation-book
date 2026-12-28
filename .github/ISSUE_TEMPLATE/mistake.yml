@@ -1,0 +1,41 @@
+name: Mistake / Greška
+description: Something in the book is wrong, outdated or unclear, or a link does not work / Nešto u knjizi nije tačno, zastarjelo je ili nije jasno, ili link ne radi
+labels: ["mistake"]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Montenegrin. / Možete pisati na crnogorskom ili engleskom.
+  - type: input
+    id: where
+    attributes:
+      label: Chapter and section / Poglavlje i odjeljak
+      description: For example 9.4, or a figure or table number / Npr. 9.4, ili broj slike ili tabele
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition / Izdanje
+      options:
+        - English (Digital Transformation)
+        - crnogorsko (Digitalna transformacija)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Verzija
+      description: On the "About this book" page / Na strani „O ovoj knjizi“
+      placeholder: "0.8.7"
+  - type: textarea
+    id: what
+    attributes:
+      label: What the book says, and what is wrong / Šta piše u knjizi i šta nije u redu
+      description: If a fact has changed, a link to a source helps. / Ako se podatak promijenio, pomaže link na izvor.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested correction / Prijedlog ispravke
+      description: Optional. / Nije obavezno.
